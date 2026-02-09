@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official site for the Benin Chamber of Commerce. Promoting local businesses and community growth.">
+    <meta name="author" content="Nehikhare Efehi">
+    <meta property="og:title" content="Benin Chamber of Commerce">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Areal_view_of_the_ancient_city_of_Benin.jpg/290px-Areal_view_of_the_ancient_city_of_Benin.jpg">
+    <meta property="og:url" content="https://beninchamber.org">
+    <title>Benin Chamber of Commerce</title>
+    
+    <link rel="icon" href="/images/nehis.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+</head>
+
+<body>
+    <header class="logo">
+        <div class="header-content">
+            <img src="images/chamber-logo.webp" alt="Benin Chamber of Commerce Logo" width="75" height="100">
+            <span class="name">Benin Chamber of Commerce</span>
+        </div>
+        <nav>
+            <button id="hamburger" aria-expanded="false">☰</button>
+            <ul id="nav-list">
+                <li class="active"><a href="/index.html">Home</a></li>
+                <li><a href="discover.html">Discover</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+            </ul>
+        </nav>
+        <!-- Header Newsletter Button -->
+        <div class="header-newsletter">
+            <button class="newsletter-button" onclick="window.location.href='newsletter.html';">Join Our Newsletter</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to the Benin Chamber of Commerce</h1>
+                <h2>Empowering Local Businesses, Building Communities...</h2>
+                <p>
+                    Discover a thriving network of businesses, opportunities for growth, 
+                    and community engagement. Join the Benin Chamber of Commerce and be 
+                    part of the movement shaping our local economy.
+                </p>
+                <a href="join.html" class="cta">Join the Chamber</a>
+            </div>
+
+            <aside class="hero-image">
+                <img src="images/hero-image.webp" alt="Benin Chamber of Commerce">
+            </aside>
+        </section>
+
+        <section class="weather-events">
+            <section class="events">
+                <h3>Upcoming Events</h3>
+                <ul>
+                    <li><span class="event-date">Dec 15th</span> - Business Networking</li>
+                    <li><span class="event-date">Jan 10th</span> - Local Market Fair</li>
+                </ul>
+            </section>
+        
+            <section class="weather">
+                <div class="weather-card">
+                    <h3>Current Weather</h3>
+                    <div class="weather-info">
+                        <img id="weather-icon" src="" alt="Weather Icon" />
+                        <p>
+                            <span id="temp">--</span>°C - 
+                            <span id="condition">--</span>
+                        </p>
+                    </div>
+                    <h4>3-Day Forecast: </h4>
+                    <ul id="forecast">
+                        <!-- Forecast items will be dynamically injected here -->
+                    </ul>
+                    <p>Page Visits: <span id="visit-counter">0</span></p>
+                </div>
+            </section>
+        </section>
+
+        <section class="spotlights" id="spotlight-container">
+            <div class="spotlight-item">
+                <img src="${member.image}" alt="${member.name}">
+                <div class="spotlight-text">
+                  <h3>${member.name}</h3>
+                  <p>${member.description}</p>
+                  <p>${member.address}</p>
+                  <a href="${member.website}" target="_blank">Visit Website</a>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Banner for Meet and Greet -->
+        <div class="banner" id="chamberBanner">
+            <div class="banner-content">
+            <p>Join us for the Chamber of Commerce Meet and Greet on Wednesday at 7:00 p.m. Don't miss it!</p>
+            <button class="close-btn" onclick="closeBanner()">❌</button>
+            </div>
+        </div>
+  
+    </main>
+    <footer>
+        <p>Contact us: info@beninchamber.org | +234 800 123 4567</p>
+        <p>
+            Project by Nehikhare Efehi for WDD 230 | 
+            <span id="year"></span>
+        </p>
+        <p id="lastModification">
+            <strong>Last Updated: <span id="date"></span></strong>
+        </p>
+    </footer>
+    
+    
+    <script src="scripts/weather-pageTracker.js"></script>
+    <script src="scripts/threeDayForecast.js"></script>
+    <script src="scripts/chamberHamburger.js"></script>
+    <script src="/scripts/getDates.js"></script>
+    <script src="scripts/spotLights.js"></script>
+    <script src="scripts/banner.js"></script>
+
+</body>
+</html>

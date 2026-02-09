@@ -1,0 +1,34 @@
+### Get all contacts
+GET  https://contacts-api-37r4.onrender.com/contacts
+
+### Get a single contact by ID (Faith)
+GET  https://contacts-api-37r4.onrender.com/contacts/68c338cdf8bd0b5cd502aa93
+
+### Get a single contact by ID (Jesse)
+GET  https://contacts-api-37r4.onrender.com/contacts/68c33bd1f8bd0b5cd502aa94
+
+### Get a single contact by ID (Osamose)
+GET  https://contacts-api-37r4.onrender.com/contacts/68c33cbef8bd0b5cd502aa95
+
+### POST or Create a new contact
+POST  https://contacts-api-37r4.onrender.com/contacts
+Content-Type: application/json
+
+{
+    "firstName": "Efehi",
+    "lastName": "Nehikhare",
+    "email": "nehis4all@yahoo.com",
+    "favoriteColor": "Purple",
+    "birthday": "1984-12-24"
+}
+
+### Update an existing contact
+PUT  https://contacts-api-37r4.onrender.com/contacts/68c338cdf8bd0b5cd502aa93
+Content-Type: application/json
+
+{
+    "email": "faithosas079@gmail.com"
+}
+
+### Delete a contact
+DELETE  https://contacts-api-37r4.onrender.com/contacts/68d2254e8c467fa2e7e5cad0

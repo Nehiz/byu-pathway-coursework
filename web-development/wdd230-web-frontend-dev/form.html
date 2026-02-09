@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An HTML frontend form.</title>
+    <meta name="description" content="Demonstrate your understanding of the learning activities by applying the concepts by adding an HTML frontend form.">
+    <meta name="author" content="Nehikhare Efehi">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Nehikhare Efehi - WDD 230 - Web Frontend Development">
+    <meta property="og:description" content="Nehikhare Efehi, Web Frontend Development course assignment portal.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Areal_view_of_the_ancient_city_of_Benin.jpg/290px-Areal_view_of_the_ancient_city_of_Benin.jpg">
+    <meta property="og:url" content="https://nehiz.github.io/wdd230/">
+
+    <!-- Stylesheets and Fonts --> 
+     
+    <link rel="stylesheet" href="styles/form.css">
+    <link rel="icon" href="images/nehis.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+    
+<body>
+    <!-- Header Section with Profile Image -->
+    <header class="profile">
+        <img src="images/profile.webp" alt="Nehikhare Efehi" width="75" height="100">
+        <span class="name">Nehikhare Efehi</span>
+    </header>
+    
+    <!-- Navigation Links -->
+    <nav>
+        <button id="hamburger" aria-expanded="false">☰</button>
+        <ul id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="chamber/index.html">Chamber</a></li>
+            <li><a href="week01/chamber-site-plan.html">Site Plan</a></li>
+            <li class="active"><a href="form.html">Form</a></li>
+        </ul>
+    </nav>
+    <!-- Main Content -->
+    <main>
+        <form action="record.html" method="get">
+            <!-- Username -->
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+        
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                pattern="[a-zA-Z0-9]{8,}" 
+                title="Password must be at least 8 alpha-numeric characters." 
+                required>
+            
+            <!-- Confirm Password -->
+            <label for="confirm-password">Confirm Password:</label>
+            <input 
+                type="password" 
+                id="confirm-password" 
+                name="confirm-password" 
+                required>
+            <span id="password-error" class="error-message"></span>
+        
+            <!-- Email -->
+            <label for="email">BYU Email:</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                pattern="[a-zA-Z0-9._%+-]+@byui\.edu$" 
+                title="Please enter a valid byui.edu email address." 
+                required>
+        
+            <!-- Page Rating -->
+            <label for="rating">Page Rating:</label>
+            <input 
+                type="range" 
+                id="rating" 
+                name="rating" 
+                min="1" 
+                max="10" 
+                step="1" 
+                oninput="document.getElementById('rating-value').textContent = this.value;">
+            <span id="rating-value">5</span>
+        
+            <!-- Submit Button -->
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        <p id="copyright">
+            <span id="year">&copy;</span>
+            <span class="name">Nehikhare Efehi</span>
+            <span class="country">Nigeria 🇳🇬</span>
+        </p>
+        <p id="lastModification">
+            <strong>Last Updated: <span id="date"></span></strong>
+        </p>
+    </footer>
+
+    <script src="scripts/formPasswordEmail.js"></script>
+    <script src="scripts/formHamburgerMenu.js"></script>
+    <script src="scripts/getDates.js"></script>
+</body>
+</html>

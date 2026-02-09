@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A lazy loading example page">
+  <title>Lazy Loading Example</title>
+  <link rel="stylesheet" href="styles/lazyload.css">
+</head>
+<body>
+  <header>
+    <h1>Lazy Loading Example</h1>
+  </header>
+  <main>
+    <img src="images/image-1.webp" alt="Nature" loading="lazy" width="400" height="600">
+    <img src="images/image-2.webp" alt="Nature" loading="lazy" width="400" height="600">
+    <img src="images/image-3.webp" alt="Nature" loading="lazy" width="400" height="600">
+    <img src="images/image-4.webp" alt="Nature" loading="lazy" width="400" height="600">
+    <img src="images/image-5.webp" alt="Nature" loading="lazy" width="400" height="600">
+    <img src="images/image-6.webp" alt="Nature" loading="lazy" width="400" height="600">
+  </main>
+  <footer>
+    <p id="copyright">
+        <span id="year">&copy;</span>
+        <span class="name">Nehikhare Efehi</span>
+        <span class="country">Nigeria 🇳🇬</span>
+    </p>
+    <p id="lastModification">
+        <strong>Last Updated: <span id="date"></span></strong>
+    </p>
+</footer>
+
+<script src="scripts/lazyLoad.js"></script>
+<script src="/scripts/getDates.js"></script>
+</body>
+</html>

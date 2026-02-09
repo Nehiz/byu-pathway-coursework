@@ -1,0 +1,323 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Typography */
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #333333; /* Dark Gray for body text */
+    line-height: 1.6;
+    background-color: #FFFFFF; /* White background */
+    font-size: 1.1rem;
+}
+
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #333;/* White for headings */
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.75rem;
+    color:#333333
+}
+
+/* Header */
+header {
+    background-color: #092f69;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    max-height: 200px;
+ 
+}
+
+.logo {
+    max-width: 180px; /* Adjust based on your logo size */
+    height: auto;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1.2rem; /* increase font size */
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    color: #F5A623; /* Sunshine Yellow for active/hover */
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+/* Hero Slideshow */
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 2rem 0;
+    overflow: hidden;
+}
+
+.hero-text h2 {
+    color: #FFFFFF;
+}
+
+.hero-slideshow {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Fixed height for slideshow */
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(42, 92, 168, 0.7); /* Semi-transparent darker blue */
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.hero-text h2 {
+    margin-bottom: 0.75rem;
+    font-size: 2.5rem;
+}
+
+.hero-text p {
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #FFFFFF;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.prev {
+    left: 1rem;
+}
+
+.next {
+    right: 1rem;
+}
+
+.cta-button {
+    background-color: #F5A623;
+    color: #212121;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;  /* I stopped here */
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #2A5CA8; /* Darker blue on hover */
+}
+
+/* Interactive Quiz */
+.interactive-quiz {
+    padding: 2rem;
+    text-align: center;
+}
+
+.interactive-quiz button {
+    background-color: #F5A623;
+    color: #212121;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+
+.interactive-quiz button:hover {
+    background-color: #2A5CA8; /* Darker blue on hover */
+}
+
+/* About and Tracks Content */
+.about-content, .tracks-content {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.track {
+    margin-bottom: 2rem;
+}
+
+.track h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Form */
+.contact-content {
+    padding: 2rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-content label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.contact-content input, .contact-content textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+}
+
+.contact-content textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.contact-content button {
+    background-color: #F5A623;
+    color: #212121;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+.contact-content button:hover {
+    background-color: #2A5CA8; /* Darker blue on hover */
+}
+
+#thank-you-message {
+    padding: 1.5rem;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.3rem;
+    color: #333333;
+    background-color: #F0F4F8; /* Light gray background for contrast */
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #092f69; /* Darker blue for better contrast */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+footer span {
+    font-weight: bold;
+}
+
+footer a {
+    color: #F5A623; /* Sunshine Yellow */
+    text-decoration: none;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+    background-color: transparent;
+}
+
+/* Responsive Design */
+@media (min-width: 600px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2rem 3rem;
+    }
+
+    .logo {
+        max-width: 250px; /* Larger logo on desktop */
+    }
+
+    nav ul {
+        margin-top: 0;
+    }
+
+    .hero-text {
+        width: 50%;
+    }
+
+    .hero-slideshow {
+        height: 500px;
+    }
+
+    .interactive-quiz {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-content, .tracks-content, .contact-content {
+        padding: 3rem;
+    }
+}

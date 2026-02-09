@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nehikhare Efehi">
+    <title>Temple Album</title>
+    <meta name="description" content="Temple Album with lazy-loaded cards for WDD 131. Filter by old, new, large, or small temples.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/filtered-styles.css">
+    <script src="scripts/filtered-scripts.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Filtered Temples</h1>
+        <nav>
+            <a href="#" data-filter="all">Home</a>
+            <a href="#" data-filter="old">Old</a>
+            <a href="#" data-filter="new">New</a>
+            <a href="#" data-filter="large">Large</a>
+            <a href="#" data-filter="small">Small</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Temple Gallery</h2>
+        <section id="temple-cards"></section>
+    </main>
+    <footer>
+        <p>© <span id="current-year"></span> 🪵Nehikhare Efehi🪵 Nigeria | WDD 131</p>
+        <p>Last Modified: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>

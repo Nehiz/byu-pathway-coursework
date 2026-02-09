@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Information page about Nigeria, including data and weather.">
+    <title>Nigeria Page</title>
+    <meta name="author" content="Nehikhare Efehi">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Lora:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/place.css">
+    <script src="scripts/place.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Nigeria</h1>
+    </header>
+    <main>
+        <div class="hero">
+            <picture>
+                <source srcset="images/hero-large.webp" media="(min-width: 1000px)">
+                <source srcset="images/hero-medium.webp" media="(min-width: 500px)">
+                <img src="images/hero-small.webp" alt="Nigerian culture" width="1500" height="750">
+            </picture>
+        </div>
+        <section class="data">
+            <h2>Data</h2>
+            <dl>
+                <dt>Area:</dt>
+                <dd>923,768 sq km</dd>
+                <dt>Population:</dt>
+                <dd>200,601,018</dd>
+                <dt>Capital:</dt>
+                <dd>Abuja</dd>
+                <dt>Official Language:</dt>
+                <dd>English</dd>
+                <dt>Currency:</dt>
+                <dd>Naira</dd>
+                <dt>Time Zone:</dt>
+                <dd>GMT+1</dd>
+                <dt>Calling Code:</dt>
+                <dd>+234</dd>
+                <dt>Internet TLD:</dt>
+                <dd>.ng</dd>
+            </dl>
+        </section>
+        <section class="weather">
+            <h2>Weather</h2>
+            <img src="images/weather-icon.svg" alt="Sunny icon" class="weather-icon-mobile">
+            <dl>
+                <dt>Temperature:</dt>
+                <dd>26.9°C</dd>
+                <dt>Conditions:</dt>
+                <dd>Sunny</dd>
+                <dt>Wind:</dt>
+                <dd>7 km/h</dd>
+                <dt>Wind Chill:</dt>
+                <dd id="wind-chill">N/A</dd>
+            </dl>
+        </section>
+    </main>
+    <footer>
+        <p>© <span id="current-year"></span> 🪵Nehikhare Efehi🪵 Nigeria</p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>

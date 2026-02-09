@@ -1,0 +1,123 @@
+/* Hero Image */
+.hero {
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    height: auto; /* Let the image take its natural height in mobile view */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    display: block; /* Remove any inline-block whitespace */
+}
+
+/* Data and Weather Sections */
+.data,
+.weather {
+    margin-bottom: 0; /* Explicitly set to 0 to ensure no gap */
+    padding: 0.5rem; /* Compact padding */
+    background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent background */
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    
+}
+
+.data h2,
+.weather h2 {
+    font-family: 'Lora', serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    width: fit-content;
+    margin: 0 auto;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background-color: var(--secondary-color); /* Nigerian green */
+    color: #FFFFFF; /* White text for better contrast */
+    padding: 0.2rem 0.5rem;
+}
+
+.weather h2::after {
+    content: '\26C5'; /* Unicode for ⛅ */
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+    display: none;
+    font-family: 'Roboto', sans-serif, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji';
+    color: #FFFFFF;
+}
+
+.weather-icon-mobile {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: 0 auto 0.5rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem;
+    justify-content: center;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 0.9rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); /* Add text shadow for readability */
+}
+
+.data dl,
+.weather dl {
+    background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent background */
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+dt {
+    font-weight: bold;
+}
+
+/* Desktop View */
+@media (min-width: 1000px) {
+    main {
+        position: relative; /* Create a positioning context for absolute children */
+        padding: 0; /* Remove padding to allow hero image to take full width */
+        max-width: 100%; /* Remove max-width constraint */
+        margin: 0; /* Ensure no margins */
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto; /* Fixed height for desktop view to allow overlay */
+        object-fit: cover; /* Image covers the area */
+    }
+
+    .data,
+    .weather {
+        position: absolute;
+        width: 25%;
+        margin: 0; /* Remove margin for absolute positioning */
+    }
+
+    .data {
+        left: 3rem; /* Position on the left */
+        top: 3rem;
+    }
+
+    .weather {
+        right: 3rem; /* Position on the right */
+        bottom: 3rem; /* Position near the bottom of the hero image */
+    }
+
+    .weather-icon-mobile {
+        display: none;
+    }
+
+    .weather h2::after {
+        display: inline; /* Show the pseudo-element in desktop view */
+    }
+}

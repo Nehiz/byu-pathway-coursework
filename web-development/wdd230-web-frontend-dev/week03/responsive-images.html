@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive images example page">
+    <title>Responsive Images Example</title>
+    <link rel="stylesheet" href="styles/responsive-images.css">
+</head>
+<body>
+  <header>
+    <h1>Responsive Images Example</h1>
+  </header>
+  <main>
+    <div class="hero">
+      <picture>
+        <source srcset="images/hero-small.webp" media="(max-width: 500px)">
+        <source srcset="images/hero-medium.webp" media="(max-width: 1000px)">
+        <img 
+            src="images/hero-large.webp" 
+            alt="A beautiful view of the Aba Temple with clear skies" 
+            width="1500" 
+            height="750">
+      </picture>
+    </div>
+  </main>
+  <footer>
+    <p id="copyright">
+        <span id="year">&copy;</span>
+        <span class="name">Nehikhare Efehi</span>
+        <span class="country">Nigeria 🇳🇬</span>
+    </p>
+    <p id="lastModification">
+        <strong>Last Updated: <span id="date"></span></strong>
+    </p>
+</footer>
+<script src="/scripts/getDates.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital@1&display=swap');
+
+:root {
+    --primary-color: #1D12D3;
+    --secondary-color: #FFFFFF;
+    --accent1-color: #FFDA27;
+    --accent2-color: #000;
+
+    --heading-font: 'Roboto', sans-serif;
+    --paragraph-font: 'Roboto', sans-serif;
+
+    --nav-background-color: #FFFFFF;
+    --nav-link-color: #696E57;
+    --nav-hover-link-color: #1D12D3;
+    --nav-hover-background-color: #FFDA27;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--Roboto);
+    color: var(--primary-color);
+}
+
+header {
+    display: grid;
+    grid-template-columns: 400px 1fr 0.5fr;
+}
+
+header img {
+    margin-left: 150px;
+}
+
+
+nav {
+    display: flex;
+}
+
+.navbar {
+    margin-top: 50px;
+}
+
+.navbar a {
+    padding: 5px 5px;
+    margin-left: 82px;
+    text-decoration: none;
+    color: steelblue;
+    font-family: calibri;
+    font-weight: 900;
+    font-size: 16px;
+}
+
+a:hover {
+    background-color: steelblue;
+    color: rgb(199, 167, 38);
+    box-shadow: 1px 1px 1px rgb(199, 167, 38);
+}
+
+
+
+
+.employee{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(70, 131, 180, 0.133);
+}
+
+
+figure img{
+    width: 350px;
+    height: 350px;
+}
+figcaption{
+    font-family: gabriola;
+    font-weight: 700;
+    font-size: 1.2em;
+}
+
+.details{
+width: 1340px;
+height: 900px;
+background-color:whitesmoke;
+}
+
+.info{
+float: left;
+margin-top:100px ;
+margin-left: 30px;
+
+}
+
+.info h1{
+    color: black;
+    font-size: 2.6em;
+    font-family: arial;
+}
+
+.info p{
+    font-size: 1.4em;
+}
+
+
+
+
+.details form{
+float: right;
+height: 600px;
+width: 600px;
+margin-right: 50px;
+margin-top: 80px;
+background-color:white;
+}
+
+
+form input[type= "text"], input[type="email"], input[type="tel"]{
+    width: 240px;
+    height: 40px;
+    margin-left: 30px;
+    margin-top: 50px;
+    padding-left: 10px;
+}
+
+form p{
+    margin-left: 30px;
+}
+
+form input[type="radio"]{
+    margin-left: 90px;
+}
+ form textarea{
+    min-width: 530px;
+    max-width: 530px;
+    min-height: 50px;
+    max-height: 50px;
+    margin-left: 30px;
+ }
+
+ form input[type="checkbox"] {
+     margin-left: 30px;
+     margin-top: 20px;
+ }
+
+ form button{
+    margin-top: 20px;
+    margin-left: 430px;
+    background-color: steelblue;
+    border: 0px solid transparent;
+    color: whitesmoke;
+    border-radius: 4px;
+    cursor: pointer;
+ }
+
+ form button:hover{
+    box-shadow: 1px 1px 1px 1px goldenrod
+ }
+
+
+.moredetails {
+    background-color: steelblue;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-evenly;
+    color: whitesmoke;
+    text-align: center;
+}
+.moredetails h4,
+a {
+    color: whitesmoke;
+    margin-top: 30px;
+}
+
+.moredetails a {
+    text-decoration: none;
+}
+
+
+.moredetails a:hover {
+    color: goldenrod;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+
+.moredetails a:hover{
+    color: goldenrod;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+footer {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+footer p {
+    float: left;
+    margin-left: 350px;
+}
+
+footer nav {
+    float: right;
+}
+
+a img {
+    width: 50px;
+    height: 50px;
+    margin-left: 20px;
+}
+
+.sociallinks a:hover {
+    border: 0px solid transparent;
+    background-color: transparent;
+    box-shadow: 0px 0px 0px transparent;
+}
